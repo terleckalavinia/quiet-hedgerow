@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiet Hedgerow</string>
+
+    <string name="splash_title">QUIET HEDGEROW</string>
+    <string name="splash_tagline">WALK THE FLOCK HOME IN THE SHADE</string>
+    <string name="loading">LOADING...</string>
+
+    <string name="menu_tagline">TILT THE AWNINGS · MOVE THE SUN · REACH THE COOP</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_levels">LEVELS</string>
+    <string name="cta_rules">GAME RULES</string>
+    <string name="cta_settings">SETTINGS</string>
+    <string name="cta_advance">ADVANCE SUN · GO</string>
+    <string name="cta_reset_tilts">RESET TILTS</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_next_lane">NEXT LANE</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_dismiss">DISMISS</string>
+    <string name="cta_show_coach">SHOW THE COACH CARD</string>
+    <string name="cta_reset_progress">RESET PROGRESS</string>
+
+    <string name="stat_level">LEVEL</string>
+    <string name="stat_stars">STARS</string>
+    <string name="stat_best">BEST LANE</string>
+    <string name="stat_adjustments">ADJUSTMENTS</string>
+    <string name="stat_adjustments_used">ADJUSTMENTS USED</string>
+    <string name="stat_shaded">SHADED</string>
+    <string name="stat_streak">STREAK</string>
+    <string name="stat_par">PAR</string>
+    <string name="stat_locked">LOCKED</string>
+
+    <string name="fmt_pair">%1$d / %2$d</string>
+    <string name="fmt_count">%1$d</string>
+    <string name="header_lane">LANE %1$d · %2$s</string>
+    <string name="header_sun">SUN %1$d / %2$d</string>
+
+    <string name="result_home">THE FLOCK IS HOME</string>
+    <string name="result_perfect">EVERY STOP IN SHADE</string>
+    <string name="result_hot">THE LANE RAN HOT</string>
+    <string name="result_caption_home">THE HENS SETTLE IN THE COOL DARK OF THE COOP.</string>
+    <string name="result_caption_hot">THREE STOPS IN FULL SUN AND THE FLOCK TURNED BACK.</string>
+
+    <string name="coach_step_1">TOUCH AN AWNING TO TILT IT</string>
+    <string name="coach_step_2">USE THE SUN BUTTON TO TAKE THE TURN</string>
+    <string name="coach_step_3">WATCH EVERY SHADOW SLIDE WITH THE SUN</string>
+    <string name="hint_controls">TOUCH AN AWNING TO TILT IT · THE SUN BUTTON TAKES THE TURN</string>
+
+    <string name="lane_1">GATE MEADOW</string>
+    <string name="lane_2">HAWTHORN GATE</string>
+    <string name="lane_3">BRAMBLE TURN</string>
+    <string name="lane_4">WILLOW DIP</string>
+    <string name="lane_5">STONE WALL RUN</string>
+    <string name="lane_6">ELDER CROSSING</string>
+    <string name="lane_7">LONG SHADOW MILE</string>
+    <string name="lane_8">COOP HILL</string>
+
+    <string name="levels_title">LANE SELECT</string>
+    <string name="levels_subtitle">EIGHT LANES OF HEDGEROW</string>
+    <string name="locked_lane_hint">CLEAR LANE %1$d FIRST</string>
+    <string name="no_stars_yet">NO STARS YET - CLEAR A LANE</string>
+    <string name="lane_tile_label">LANE %1$d</string>
+    <string name="lane_best">BEST %1$d</string>
+
+    <string name="rules_title">GAME RULES</string>
+    <string name="rules_subtitle">HOW THE SHADE IS PLANNED</string>
+    <string name="rules_1_title">1 THE LANE</string>
+    <string name="rules_1_body">The flock walks from the gate to the coop, halting on one marked stop per row. A stop in shade is a calm stop.</string>
+    <string name="rules_2_title">2 TILT AN AWNING</string>
+    <string name="rules_2_body">Touch an awning to cycle its tilt one notch. Each touch spends one adjustment from the lane budget. Rusted awnings never move.</string>
+    <string name="rules_3_title">3 MOVE THE SUN</string>
+    <string name="rules_3_body">The sun button advances the sun one turn. Every shadow slides by the turn shift and takes the turn spread in width.</string>
+    <string name="rules_4_title">4 REACH THE COOP</string>
+    <string name="rules_4_body">Three stops in full sun end the walk. Shade three stops in a row and one adjustment is handed back.</string>
+    <string name="rules_table_title">SUN ANGLE TABLE</string>
+    <string name="rules_table_head">TURN · SHIFT · SPREAD</string>
+    <string name="rules_table_row">%1$d · %2$s · %3$d</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_subtitle">THE LANE, THE WAY YOU READ IT</string>
+    <string name="setting_preview">SHADE PREVIEW</string>
+    <string name="setting_preview_hint">Dashed outline of where each shadow lands next turn.</string>
+    <string name="setting_texture">SHADE TEXTURE</string>
+    <string name="setting_texture_hint">Hatch and a check mark on shaded cells, so shade reads without colour.</string>
+    <string name="setting_coach">COACH HINTS</string>
+    <string name="setting_coach_hint">Show the three step coach card at the top of the next round.</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <string name="confirm_reset_title">ERASE EVERY LANE?</string>
+    <string name="confirm_reset_body">Stars, unlocked lanes and best counts are cleared. This cannot be undone.</string>
+    <string name="confirm_erase">ERASE</string>
+    <string name="confirm_keep">KEEP</string>
+
+    <string name="pause_title">LANE PAUSED</string>
+    <string name="pause_body">The sun will wait.</string>
+
+    <string name="a11y_pause">Pause the round</string>
+    <string name="a11y_flock">The flock on the lane</string>
+    <string name="a11y_coop">The coop at the end of the lane</string>
+    <string name="a11y_sun">Sun dial</string>
+    <string name="a11y_logo">Hedgerow emblem</string>
+    <string name="a11y_heat">Heat %1$d of %2$d</string>
+    <string name="a11y_stars">%1$d of %2$d stars</string>
+    <string name="a11y_shaded">Shaded %1$d of %2$d stops</string>
+    <string name="a11y_awning_free">Awning on row %1$d, tilt %2$d</string>
+    <string name="a11y_awning_rusted">Rusted awning on row %1$d</string>
+    <string name="a11y_lane_locked">Locked</string>
+    <string name="a11y_lane_open">Open</string>
+</resources>
